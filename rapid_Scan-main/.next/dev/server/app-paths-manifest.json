@@ -1,0 +1,15 @@
+{
+  "/api/attendance/export/route": "app/api/attendance/export/route.js",
+  "/api/attendance/mark/route": "app/api/attendance/mark/route.js",
+  "/api/attendance/route": "app/api/attendance/route.js",
+  "/api/auth/login/route": "app/api/auth/login/route.js",
+  "/api/classes/[id]/route": "app/api/classes/[id]/route.js",
+  "/api/classes/route": "app/api/classes/route.js",
+  "/api/student/login/route": "app/api/student/login/route.js",
+  "/page": "app/page.js",
+  "/student/login/page": "app/student/login/page.js",
+  "/student/scan/page": "app/student/scan/page.js",
+  "/teacher/class/[id]/page": "app/teacher/class/[id]/page.js",
+  "/teacher/dashboard/page": "app/teacher/dashboard/page.js",
+  "/teacher/login/page": "app/teacher/login/page.js"
+}

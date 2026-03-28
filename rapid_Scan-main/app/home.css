@@ -1,0 +1,128 @@
+.home-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    gap: 3rem;
+    position: relative;
+    padding: 2rem;
+}
+
+.about-link {
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+    color: #3b82f6;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: color 0.2s;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    border: 1px solid #3b82f6;
+}
+
+.about-link:hover {
+    color: #2563eb;
+    border-color: #2563eb;
+}
+
+.home-content {
+    text-align: center;
+    max-width: 800px;
+    width: 100%;
+}
+
+.home-title {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.home-subtitle {
+    color: var(--text-secondary);
+    font-size: 1.2rem;
+}
+
+.portal-cards {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+}
+
+.portal-card {
+    text-decoration: none;
+    text-align: center;
+    width: 250px;
+    transition: transform 0.2s;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.portal-card h2 {
+    margin: 0;
+}
+
+.portal-card p {
+    color: var(--text-secondary);
+}
+
+.portal-card .btn {
+    width: 100%;
+}
+
+.portal-icon {
+    font-size: 3rem;
+}
+
+.home-footer {
+    margin-top: 50px;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 0.85rem;
+    color: #777;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .home-container {
+        padding: 1rem;
+        gap: 2rem;
+    }
+
+    .about-link {
+        top: 1rem;
+        right: 1rem;
+        font-size: 0.875rem;
+        padding: 0.4rem 0.8rem;
+    }
+
+    .home-title {
+        font-size: 2.5rem;
+    }
+
+    .home-subtitle {
+        font-size: 1rem;
+    }
+
+    .portal-cards {
+        flex-direction: column;
+        gap: 1.5rem;
+        padding: 0 1rem;
+    }
+
+    .portal-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .home-footer {
+        font-size: 0.75rem;
+        padding: 15px 1rem;
+    }
+}

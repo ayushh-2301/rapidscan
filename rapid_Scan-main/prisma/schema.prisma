@@ -1,0 +1,70 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Instructor {
+  id       String  @id @default(uuid())
+  username String  @unique
+  password String
+  classes  Class[]
+}
+
+model Class {
+  id           String             @id @default(uuid())
+  name         String
+  instructorId String
+  instructor   Instructor         @relation(fields: [instructorId], references: [id])
+  enrollments  ClassEnrollment[]
+  attendances  Attendance[]
+  createdAt    DateTime           @default(now())
+}
+
+model Student {
+  id          String             @id @default(uuid())
+  regNo       String             @unique
+  name        String
+  enrollments ClassEnrollment[]
+  attendances Attendance[]
+}
+
+model ClassEnrollment {
+  id        String   @id @default(uuid())
+  studentId String
+  classId   String
+  student   Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  class     Class    @relation(fields: [classId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+
+  @@unique([studentId, classId])
+  @@index([studentId])
+  @@index([classId])
+}
+
+model Attendance {
+  id        String   @id @default(uuid())
+  studentId String
+  classId   String
+  date      DateTime @default(now())
+  student   Student  @relation(fields: [studentId], references: [id])
+  class     Class    @relation(fields: [classId], references: [id])
+}
+
+model AttendanceAttempt {
+  id          String   @id @default(uuid())
+  ipAddress   String
+  fingerprint String
+  timestamp   DateTime @default(now())
+  studentId   String
+  classId     String
+  success     Boolean
+  
+  @@index([ipAddress, fingerprint, timestamp])
+}

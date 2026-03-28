@@ -1,0 +1,19 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/about/page": "/about",
+  "/api/attendance/export/route": "/api/attendance/export",
+  "/api/attendance/mark/route": "/api/attendance/mark",
+  "/api/attendance/route": "/api/attendance",
+  "/api/auth/login/route": "/api/auth/login",
+  "/api/auth/register/route": "/api/auth/register",
+  "/api/classes/[id]/route": "/api/classes/[id]",
+  "/api/classes/route": "/api/classes",
+  "/api/student/login/route": "/api/student/login",
+  "/page": "/",
+  "/student/login/page": "/student/login",
+  "/student/scan/page": "/student/scan",
+  "/teacher/class/[id]/page": "/teacher/class/[id]",
+  "/teacher/dashboard/page": "/teacher/dashboard",
+  "/teacher/login/page": "/teacher/login"
+}
